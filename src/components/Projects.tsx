@@ -44,7 +44,7 @@ export default function Projects() {
   }, []);
 
   return (
-    <section id="projects" ref={ref} className="py-5 px-6 md:px-5 h-full"
+    <section id="projects" ref={ref} className="py-5 px-6 md:px-5 h-full overflow-y-auto"
       style={{ background: "var(--bg2)" }}>
       <div className="max-w-7xl mx-auto">
         <p className="reveal section-label mb-12">Projects</p>
